@@ -1,0 +1,270 @@
+2026-04-03 15:21:09,168 - agent - ERROR - file_handler.py:39 - [listdir_with_allowed_type] data is not a directory
+2026-04-03 15:21:09,168 - agent - ERROR - file_handler.py:11 - File txt does not exist
+2026-04-03 15:21:09,169 - agent - ERROR - vector_store.py:89 - [加载知识库]txt 加载失败。Error loading txt
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_community/document_loaders/text.py", line 42, in lazy_load
+    with open(self.file_path, encoding=self.encoding) as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'txt'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/chris/Git/ai-agent-study/05AgentToCProjcet/rag/vector_store.py", line 70, in load_document
+    documents:list[Document]= get_file_documents(path)
+                              ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/chris/Git/ai-agent-study/05AgentToCProjcet/rag/vector_store.py", line 53, in get_file_documents
+    return text_loader(read_path)
+  File "/Users/chris/Git/ai-agent-study/05AgentToCProjcet/utils/file_handler.py", line 52, in text_loader
+    return TextLoader(file_path).load()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_core/document_loaders/base.py", line 43, in load
+    return list(self.lazy_load())
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_community/document_loaders/text.py", line 58, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading txt
+2026-04-03 15:21:09,170 - agent - ERROR - file_handler.py:11 - File pdf does not exist
+2026-04-03 15:21:09,170 - agent - ERROR - vector_store.py:89 - [加载知识库]pdf 加载失败。File path pdf is not a valid file or url
+Traceback (most recent call last):
+  File "/Users/chris/Git/ai-agent-study/05AgentToCProjcet/rag/vector_store.py", line 70, in load_document
+    documents:list[Document]= get_file_documents(path)
+                              ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/chris/Git/ai-agent-study/05AgentToCProjcet/rag/vector_store.py", line 55, in get_file_documents
+    return pdf_loader(read_path)
+  File "/Users/chris/Git/ai-agent-study/05AgentToCProjcet/utils/file_handler.py", line 49, in pdf_loader
+    return PyPDFLoader(file_path,password=password).load()
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_community/document_loaders/pdf.py", line 281, in __init__
+    super().__init__(file_path, headers=headers)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_community/document_loaders/pdf.py", line 140, in __init__
+    raise ValueError("File path %s is not a valid file or url" % self.file_path)
+ValueError: File path pdf is not a valid file or url
+2026-04-03 15:27:10,847 - agent - ERROR - vector_store.py:89 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/选购指南.txt 加载失败。'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+Traceback (most recent call last):
+  File "/Users/chris/Git/ai-agent-study/05AgentToCProjcet/rag/vector_store.py", line 83, in load_document
+    self.vector_store.add_documents(split_document)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_core/vectorstores/base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_chroma/vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+2026-04-03 15:27:10,852 - agent - ERROR - vector_store.py:89 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/扫地机器人100问2.txt 加载失败。'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+Traceback (most recent call last):
+  File "/Users/chris/Git/ai-agent-study/05AgentToCProjcet/rag/vector_store.py", line 83, in load_document
+    self.vector_store.add_documents(split_document)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_core/vectorstores/base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_chroma/vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+2026-04-03 15:27:10,857 - agent - ERROR - vector_store.py:89 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/故障排除.txt 加载失败。'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+Traceback (most recent call last):
+  File "/Users/chris/Git/ai-agent-study/05AgentToCProjcet/rag/vector_store.py", line 83, in load_document
+    self.vector_store.add_documents(split_document)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_core/vectorstores/base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_chroma/vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+2026-04-03 15:27:10,860 - agent - ERROR - vector_store.py:89 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/扫拖一体机器人100问.txt 加载失败。'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+Traceback (most recent call last):
+  File "/Users/chris/Git/ai-agent-study/05AgentToCProjcet/rag/vector_store.py", line 83, in load_document
+    self.vector_store.add_documents(split_document)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_core/vectorstores/base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_chroma/vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+2026-04-03 15:27:10,865 - agent - ERROR - vector_store.py:89 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/维护保养.txt 加载失败。'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+Traceback (most recent call last):
+  File "/Users/chris/Git/ai-agent-study/05AgentToCProjcet/rag/vector_store.py", line 83, in load_document
+    self.vector_store.add_documents(split_document)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_core/vectorstores/base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_chroma/vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+2026-04-03 15:27:11,238 - agent - ERROR - vector_store.py:89 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/扫地机器人100问.pdf 加载失败。'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+Traceback (most recent call last):
+  File "/Users/chris/Git/ai-agent-study/05AgentToCProjcet/rag/vector_store.py", line 83, in load_document
+    self.vector_store.add_documents(split_document)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_core/vectorstores/base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_chroma/vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+2026-04-03 15:36:38,485 - agent - ERROR - vector_store.py:89 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/选购指南.txt 加载失败。'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+Traceback (most recent call last):
+  File "/Users/chris/Git/ai-agent-study/05AgentToCProjcet/rag/vector_store.py", line 83, in load_document
+    self.vector_store.add_documents(split_document)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_core/vectorstores/base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_chroma/vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+2026-04-03 15:36:38,489 - agent - ERROR - vector_store.py:89 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/扫地机器人100问2.txt 加载失败。'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+Traceback (most recent call last):
+  File "/Users/chris/Git/ai-agent-study/05AgentToCProjcet/rag/vector_store.py", line 83, in load_document
+    self.vector_store.add_documents(split_document)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_core/vectorstores/base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_chroma/vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+2026-04-03 15:36:38,493 - agent - ERROR - vector_store.py:89 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/故障排除.txt 加载失败。'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+Traceback (most recent call last):
+  File "/Users/chris/Git/ai-agent-study/05AgentToCProjcet/rag/vector_store.py", line 83, in load_document
+    self.vector_store.add_documents(split_document)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_core/vectorstores/base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_chroma/vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+2026-04-03 15:36:38,496 - agent - ERROR - vector_store.py:89 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/扫拖一体机器人100问.txt 加载失败。'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+Traceback (most recent call last):
+  File "/Users/chris/Git/ai-agent-study/05AgentToCProjcet/rag/vector_store.py", line 83, in load_document
+    self.vector_store.add_documents(split_document)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_core/vectorstores/base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_chroma/vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+2026-04-03 15:36:38,501 - agent - ERROR - vector_store.py:89 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/维护保养.txt 加载失败。'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+Traceback (most recent call last):
+  File "/Users/chris/Git/ai-agent-study/05AgentToCProjcet/rag/vector_store.py", line 83, in load_document
+    self.vector_store.add_documents(split_document)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_core/vectorstores/base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_chroma/vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+2026-04-03 15:36:38,643 - agent - ERROR - vector_store.py:89 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/扫地机器人100问.pdf 加载失败。'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+Traceback (most recent call last):
+  File "/Users/chris/Git/ai-agent-study/05AgentToCProjcet/rag/vector_store.py", line 83, in load_document
+    self.vector_store.add_documents(split_document)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_core/vectorstores/base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_chroma/vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+2026-04-03 15:40:33,337 - agent - ERROR - vector_store.py:89 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/选购指南.txt 加载失败。'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+Traceback (most recent call last):
+  File "/Users/chris/Git/ai-agent-study/05AgentToCProjcet/rag/vector_store.py", line 83, in load_document
+    self.vector_store.add_documents(split_document)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_core/vectorstores/base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_chroma/vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+2026-04-03 15:40:33,338 - agent - ERROR - vector_store.py:89 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/扫地机器人100问2.txt 加载失败。'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+Traceback (most recent call last):
+  File "/Users/chris/Git/ai-agent-study/05AgentToCProjcet/rag/vector_store.py", line 83, in load_document
+    self.vector_store.add_documents(split_document)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_core/vectorstores/base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_chroma/vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+2026-04-03 15:40:33,339 - agent - ERROR - vector_store.py:89 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/故障排除.txt 加载失败。'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+Traceback (most recent call last):
+  File "/Users/chris/Git/ai-agent-study/05AgentToCProjcet/rag/vector_store.py", line 83, in load_document
+    self.vector_store.add_documents(split_document)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_core/vectorstores/base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_chroma/vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+2026-04-03 15:40:33,340 - agent - ERROR - vector_store.py:89 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/扫拖一体机器人100问.txt 加载失败。'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+Traceback (most recent call last):
+  File "/Users/chris/Git/ai-agent-study/05AgentToCProjcet/rag/vector_store.py", line 83, in load_document
+    self.vector_store.add_documents(split_document)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_core/vectorstores/base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_chroma/vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+2026-04-03 15:40:33,341 - agent - ERROR - vector_store.py:89 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/维护保养.txt 加载失败。'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+Traceback (most recent call last):
+  File "/Users/chris/Git/ai-agent-study/05AgentToCProjcet/rag/vector_store.py", line 83, in load_document
+    self.vector_store.add_documents(split_document)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_core/vectorstores/base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_chroma/vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+2026-04-03 15:40:33,491 - agent - ERROR - vector_store.py:89 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/扫地机器人100问.pdf 加载失败。'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+Traceback (most recent call last):
+  File "/Users/chris/Git/ai-agent-study/05AgentToCProjcet/rag/vector_store.py", line 83, in load_document
+    self.vector_store.add_documents(split_document)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_core/vectorstores/base.py", line 258, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/langchain_chroma/vectorstores.py", line 627, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmbeddingsModelFactory' object has no attribute 'embed_documents'
+2026-04-03 15:44:10,196 - agent - INFO - vector_store.py:86 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/选购指南.txt内容加载成功
+2026-04-03 15:44:27,794 - agent - INFO - vector_store.py:86 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/扫地机器人100问2.txt内容加载成功
+2026-04-03 15:44:53,275 - agent - INFO - vector_store.py:86 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/故障排除.txt内容加载成功
+2026-04-03 15:45:08,024 - agent - INFO - vector_store.py:86 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/扫拖一体机器人100问.txt内容加载成功
+2026-04-03 15:45:23,929 - agent - INFO - vector_store.py:86 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/维护保养.txt内容加载成功
+2026-04-03 15:45:36,602 - agent - INFO - vector_store.py:86 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/扫地机器人100问.pdf内容加载成功
+2026-04-03 15:47:40,070 - agent - INFO - vector_store.py:67 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/选购指南.txt内容已经存在知识库中，跳过
+2026-04-03 15:47:40,070 - agent - INFO - vector_store.py:67 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/扫地机器人100问2.txt内容已经存在知识库中，跳过
+2026-04-03 15:47:40,070 - agent - INFO - vector_store.py:67 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/故障排除.txt内容已经存在知识库中，跳过
+2026-04-03 15:47:40,070 - agent - INFO - vector_store.py:67 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/扫拖一体机器人100问.txt内容已经存在知识库中，跳过
+2026-04-03 15:47:40,070 - agent - INFO - vector_store.py:67 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/维护保养.txt内容已经存在知识库中，跳过
+2026-04-03 15:47:40,071 - agent - INFO - vector_store.py:67 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/扫地机器人100问.pdf内容已经存在知识库中，跳过

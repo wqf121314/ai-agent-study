@@ -1,0 +1,568 @@
+2026-04-04 14:48:55,097 - agent - INFO - vector_store.py:69 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/选购指南.txt内容已经存在知识库中，跳过
+2026-04-04 14:48:55,097 - agent - INFO - vector_store.py:69 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/扫地机器人100问2.txt内容已经存在知识库中，跳过
+2026-04-04 14:48:55,097 - agent - INFO - vector_store.py:69 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/故障排除.txt内容已经存在知识库中，跳过
+2026-04-04 14:48:55,098 - agent - INFO - vector_store.py:69 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/扫拖一体机器人100问.txt内容已经存在知识库中，跳过
+2026-04-04 14:48:55,098 - agent - INFO - vector_store.py:69 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/维护保养.txt内容已经存在知识库中，跳过
+2026-04-04 14:48:55,099 - agent - INFO - vector_store.py:69 - [加载知识库]/Users/chris/Git/ai-agent-study/05AgentToCProjcet/data/扫地机器人100问.pdf内容已经存在知识库中，跳过
+2026-04-04 15:30:37,022 - agent - WARNING - agent_tools.py:84 - [fetch_external_data]未能检索到用户:2001在2025-01的使用记录数据
+2026-04-04 16:09:47,966 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有1条消息
+2026-04-04 16:09:47,966 - agent - DEBUG - middleware.py:44 - [log_before_model] HumanMessage| 扫地机器人在我所在的城市的气温下如何保养？
+2026-04-04 16:09:53,236 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：get_user_location
+2026-04-04 16:09:53,236 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{}
+2026-04-04 16:09:53,237 - agent - ERROR - middleware.py:34 - [monitor_tool]工具get_user_location调用失败，原因:type object 'random' has no attribute 'choice'
+2026-04-04 16:12:17,537 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有1条消息
+2026-04-04 16:12:17,537 - agent - DEBUG - middleware.py:44 - [log_before_model] HumanMessage| 扫地机器人在我所在的城市的气温下如何保养？
+2026-04-04 16:12:23,119 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：get_user_location
+2026-04-04 16:12:23,120 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{}
+2026-04-04 16:12:23,121 - agent - ERROR - middleware.py:34 - [monitor_tool]工具get_user_location调用失败，原因:type object 'random' has no attribute 'choice'
+2026-04-04 16:14:15,201 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有1条消息
+2026-04-04 16:14:15,201 - agent - DEBUG - middleware.py:44 - [log_before_model] HumanMessage| 扫地机器人在我所在的城市的气温下如何保养？
+2026-04-04 16:14:20,303 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：get_user_location
+2026-04-04 16:14:20,304 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{}
+2026-04-04 16:14:20,305 - agent - INFO - middleware.py:26 - [monitor_tool]工具get_user_location调用成功
+2026-04-04 16:14:20,306 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有3条消息
+2026-04-04 16:14:20,306 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 广州
+2026-04-04 16:14:23,917 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：get_weather
+2026-04-04 16:14:23,917 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'city': '广州'}
+2026-04-04 16:14:23,918 - agent - INFO - middleware.py:26 - [monitor_tool]工具get_weather调用成功
+2026-04-04 16:14:23,919 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有5条消息
+2026-04-04 16:14:23,919 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 城市广州天气为晴天，气温24摄氏度，空气湿度55%，南风1级，AQI21，最近6小小时降雨概率极低。
+2026-04-04 16:14:29,171 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：rag_summarize
+2026-04-04 16:14:29,172 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'query': '扫地机器人在20-25摄氏度、湿度50-60%环境下的保养方法'}
+2026-04-04 16:14:34,810 - agent - INFO - middleware.py:26 - [monitor_tool]工具rag_summarize调用成功
+2026-04-04 16:14:34,812 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有7条消息
+2026-04-04 16:14:34,812 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 参考资料中未提及扫地机器人在20-25摄氏度、湿度50-60%环境下的具体保养方法。
+2026-04-04 16:14:40,036 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：rag_summarize
+2026-04-04 16:14:40,036 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'query': '扫地机器人日常保养方法'}
+2026-04-04 16:14:45,056 - agent - INFO - middleware.py:26 - [monitor_tool]工具rag_summarize调用成功
+2026-04-04 16:14:45,057 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有9条消息
+2026-04-04 16:14:45,057 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 定期清理滚刷和边刷上的缠绕物，清空尘盒，擦拭传感器和充电触点，检查并清理滤网，避免在潮湿或有水区域使用，长时间不用时断电存放。
+2026-04-04 16:17:09,701 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有1条消息
+2026-04-04 16:17:09,701 - agent - DEBUG - middleware.py:44 - [log_before_model] HumanMessage| 扫地机器人在我所在的城市的气温下如何保养？
+2026-04-04 16:17:14,445 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：get_user_location
+2026-04-04 16:17:14,445 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{}
+2026-04-04 16:17:14,446 - agent - INFO - middleware.py:26 - [monitor_tool]工具get_user_location调用成功
+2026-04-04 16:17:14,447 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有3条消息
+2026-04-04 16:17:14,447 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 合肥
+2026-04-04 16:17:18,348 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：get_weather
+2026-04-04 16:17:18,348 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'city': '合肥'}
+2026-04-04 16:17:18,349 - agent - INFO - middleware.py:26 - [monitor_tool]工具get_weather调用成功
+2026-04-04 16:17:18,350 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有5条消息
+2026-04-04 16:17:18,350 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 城市合肥天气为晴天，气温24摄氏度，空气湿度55%，南风1级，AQI21，最近6小小时降雨概率极低。
+2026-04-04 16:17:23,654 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：rag_summarize
+2026-04-04 16:17:23,655 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'query': '扫地机器人在24摄氏度55%湿度环境下的保养方法'}
+2026-04-04 16:17:25,406 - agent - INFO - rag_service.py:12 - 你是专注于"基于参考资料总结"的AI助手，需结合用户提问和向量检索到的参考资料，生成简洁准确的概括回答。
+
+### 输入信息
+1. 用户提问：扫地机器人在24摄氏度55%湿度环境下的保养方法
+2. 参考资料(在下一个###之前内容均为参考资料)：
+
+### 严格遵守以下约束（违反将导致回答无效）
+1. 内容合规：禁止包含违法、侵权、攻击性信息；
+2. 事实准确：回答必须完全基于参考资料中的信息，不编造、不添加未提及的内容，不做主观推断；
+3. 语言要求：仅用中文回答，语气客观、简洁，不冗余；
+4. 聚焦提问：严格围绕用户原始提问总结，不扩充问题范围、不额外追问、不构造新query；
+5. 格式要求：仅输出概括内容本身，以纯文本字符串形式呈现，不封装为字典、列表、JSON等任何结构，不附带额外说明。
+
+2026-04-04 16:17:28,945 - agent - INFO - middleware.py:26 - [monitor_tool]工具rag_summarize调用成功
+2026-04-04 16:17:28,947 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有7条消息
+2026-04-04 16:17:28,947 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 参考资料中未提及扫地机器人在24摄氏度55%湿度环境下的具体保养方法。
+2026-04-04 16:17:32,880 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：rag_summarize
+2026-04-04 16:17:32,880 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'query': '扫地机器人日常保养维护方法'}
+2026-04-04 16:17:34,718 - agent - INFO - rag_service.py:12 - 你是专注于"基于参考资料总结"的AI助手，需结合用户提问和向量检索到的参考资料，生成简洁准确的概括回答。
+
+### 输入信息
+1. 用户提问：扫地机器人日常保养维护方法
+2. 参考资料(在下一个###之前内容均为参考资料)：
+
+### 严格遵守以下约束（违反将导致回答无效）
+1. 内容合规：禁止包含违法、侵权、攻击性信息；
+2. 事实准确：回答必须完全基于参考资料中的信息，不编造、不添加未提及的内容，不做主观推断；
+3. 语言要求：仅用中文回答，语气客观、简洁，不冗余；
+4. 聚焦提问：严格围绕用户原始提问总结，不扩充问题范围、不额外追问、不构造新query；
+5. 格式要求：仅输出概括内容本身，以纯文本字符串形式呈现，不封装为字典、列表、JSON等任何结构，不附带额外说明。
+
+2026-04-04 16:17:37,698 - agent - INFO - middleware.py:26 - [monitor_tool]工具rag_summarize调用成功
+2026-04-04 16:17:37,699 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有9条消息
+2026-04-04 16:17:37,699 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 定期清理尘盒、滤网和滚刷，检查并清除边刷及传感器上的缠绕物，保持充电座周围清洁，避免在潮湿或高温环境中使用。
+2026-04-04 16:17:55,932 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有1条消息
+2026-04-04 16:17:55,932 - agent - DEBUG - middleware.py:44 - [log_before_model] HumanMessage| 扫地机器人在我所在的城市的气温下如何保养？
+2026-04-04 16:18:01,448 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：get_user_location
+2026-04-04 16:18:01,448 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{}
+2026-04-04 16:18:01,449 - agent - INFO - middleware.py:26 - [monitor_tool]工具get_user_location调用成功
+2026-04-04 16:18:01,450 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有3条消息
+2026-04-04 16:18:01,450 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 广州
+2026-04-04 16:18:05,854 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：get_weather
+2026-04-04 16:18:05,854 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'city': '广州'}
+2026-04-04 16:18:05,855 - agent - INFO - middleware.py:26 - [monitor_tool]工具get_weather调用成功
+2026-04-04 16:18:05,857 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有5条消息
+2026-04-04 16:18:05,857 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 城市广州天气为晴天，气温24摄氏度，空气湿度55%，南风1级，AQI21，最近6小小时降雨概率极低。
+2026-04-04 16:18:11,277 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：rag_summarize
+2026-04-04 16:18:11,278 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'query': '扫地机器人在24摄氏度、55%湿度环境下的保养方法'}
+2026-04-04 16:18:12,815 - agent - INFO - rag_service.py:12 - [RagSummarizeService]:提示词:你是专注于"基于参考资料总结"的AI助手，需结合用户提问和向量检索到的参考资料，生成简洁准确的概括回答。
+
+### 输入信息
+1. 用户提问：扫地机器人在24摄氏度、55%湿度环境下的保养方法
+2. 参考资料(在下一个###之前内容均为参考资料)：
+
+### 严格遵守以下约束（违反将导致回答无效）
+1. 内容合规：禁止包含违法、侵权、攻击性信息；
+2. 事实准确：回答必须完全基于参考资料中的信息，不编造、不添加未提及的内容，不做主观推断；
+3. 语言要求：仅用中文回答，语气客观、简洁，不冗余；
+4. 聚焦提问：严格围绕用户原始提问总结，不扩充问题范围、不额外追问、不构造新query；
+5. 格式要求：仅输出概括内容本身，以纯文本字符串形式呈现，不封装为字典、列表、JSON等任何结构，不附带额外说明。
+
+2026-04-04 16:18:16,171 - agent - INFO - middleware.py:26 - [monitor_tool]工具rag_summarize调用成功
+2026-04-04 16:18:16,172 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有7条消息
+2026-04-04 16:18:16,172 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 参考资料中未提及扫地机器人在24摄氏度、55%湿度环境下的具体保养方法。
+2026-04-04 16:21:33,731 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有1条消息
+2026-04-04 16:21:33,732 - agent - DEBUG - middleware.py:44 - [log_before_model] HumanMessage| 给我生成我的使用报告
+2026-04-04 16:21:38,044 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：get_user_id
+2026-04-04 16:21:38,044 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{}
+2026-04-04 16:21:38,045 - agent - INFO - middleware.py:26 - [monitor_tool]工具get_user_id调用成功
+2026-04-04 16:21:38,046 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有3条消息
+2026-04-04 16:21:38,046 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 1002
+2026-04-04 16:21:42,019 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：get_current_month
+2026-04-04 16:21:42,020 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{}
+2026-04-04 16:21:42,020 - agent - INFO - middleware.py:26 - [monitor_tool]工具get_current_month调用成功
+2026-04-04 16:21:42,021 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有5条消息
+2026-04-04 16:21:42,021 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 2025-06
+2026-04-04 16:21:45,502 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：fill_context_for_report
+2026-04-04 16:21:45,502 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{}
+2026-04-04 16:21:45,503 - agent - INFO - middleware.py:26 - [monitor_tool]工具fill_context_for_report调用成功
+2026-04-04 16:21:45,503 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有7条消息
+2026-04-04 16:21:45,503 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| fill_context_for_report 已调用
+2026-04-04 16:21:49,858 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：fetch_external_data
+2026-04-04 16:21:49,858 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'user_id': '1002', 'month': '2025-06'}
+2026-04-04 16:21:49,860 - agent - INFO - middleware.py:26 - [monitor_tool]工具fetch_external_data调用成功
+2026-04-04 16:21:49,860 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有9条消息
+2026-04-04 16:21:49,861 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| {"特征": "70㎡公寓 | 情侣 | 瓷砖", "效率": "覆盖率:88%\\n避障失败:2次/周（电线缠绕）", "耗材": "边刷磨损:中度\\n尘盒清理:每3天", "对比": "拖地功能使用率低于同类30%"}
+2026-04-04 16:21:53,634 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：rag_summarize
+2026-04-04 16:21:53,634 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'query': '扫地机器人边刷磨损保养建议'}
+2026-04-04 16:21:54,956 - agent - INFO - rag_service.py:12 - [RagSummarizeService]:提示词:你是专注于"基于参考资料总结"的AI助手，需结合用户提问和向量检索到的参考资料，生成简洁准确的概括回答。
+
+### 输入信息
+1. 用户提问：扫地机器人边刷磨损保养建议
+2. 参考资料(在下一个###之前内容均为参考资料)：
+
+### 严格遵守以下约束（违反将导致回答无效）
+1. 内容合规：禁止包含违法、侵权、攻击性信息；
+2. 事实准确：回答必须完全基于参考资料中的信息，不编造、不添加未提及的内容，不做主观推断；
+3. 语言要求：仅用中文回答，语气客观、简洁，不冗余；
+4. 聚焦提问：严格围绕用户原始提问总结，不扩充问题范围、不额外追问、不构造新query；
+5. 格式要求：仅输出概括内容本身，以纯文本字符串形式呈现，不封装为字典、列表、JSON等任何结构，不附带额外说明。
+
+2026-04-04 16:21:58,126 - agent - INFO - middleware.py:26 - [monitor_tool]工具rag_summarize调用成功
+2026-04-04 16:21:58,128 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有11条消息
+2026-04-04 16:21:58,128 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 边刷磨损后应及时更换，避免影响清扫效果；定期清理边刷缠绕的毛发和杂物，可延长使用寿命；建议每3-6个月检查一次边刷状态，根据使用频率和地面状况决定是否更换。
+2026-04-04 16:22:01,988 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：rag_summarize
+2026-04-04 16:22:01,988 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'query': '扫地机器人拖地功能使用建议'}
+2026-04-04 16:22:03,530 - agent - INFO - rag_service.py:12 - [RagSummarizeService]:提示词:你是专注于"基于参考资料总结"的AI助手，需结合用户提问和向量检索到的参考资料，生成简洁准确的概括回答。
+
+### 输入信息
+1. 用户提问：扫地机器人拖地功能使用建议
+2. 参考资料(在下一个###之前内容均为参考资料)：
+
+### 严格遵守以下约束（违反将导致回答无效）
+1. 内容合规：禁止包含违法、侵权、攻击性信息；
+2. 事实准确：回答必须完全基于参考资料中的信息，不编造、不添加未提及的内容，不做主观推断；
+3. 语言要求：仅用中文回答，语气客观、简洁，不冗余；
+4. 聚焦提问：严格围绕用户原始提问总结，不扩充问题范围、不额外追问、不构造新query；
+5. 格式要求：仅输出概括内容本身，以纯文本字符串形式呈现，不封装为字典、列表、JSON等任何结构，不附带额外说明。
+
+2026-04-04 16:22:08,387 - agent - INFO - middleware.py:26 - [monitor_tool]工具rag_summarize调用成功
+2026-04-04 16:22:08,388 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有13条消息
+2026-04-04 16:22:08,388 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 使用扫地机器人的拖地功能前，应先清扫地面，避免灰尘与水混合形成泥渍；建议使用专用拖布并定期清洗；拖地时尽量清空地面障碍物，确保机器人顺畅运行；根据地面材质选择合适的水量档位，避免木地板受潮；使用后及时清理水箱和拖布，防止异味和细菌滋生。
+2026-04-04 16:22:13,046 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：rag_summarize
+2026-04-04 16:22:13,046 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'query': '扫地机器人避障失败电线缠绕解决方案'}
+2026-04-04 16:22:15,302 - agent - INFO - rag_service.py:12 - [RagSummarizeService]:提示词:你是专注于"基于参考资料总结"的AI助手，需结合用户提问和向量检索到的参考资料，生成简洁准确的概括回答。
+
+### 输入信息
+1. 用户提问：扫地机器人避障失败电线缠绕解决方案
+2. 参考资料(在下一个###之前内容均为参考资料)：
+
+### 严格遵守以下约束（违反将导致回答无效）
+1. 内容合规：禁止包含违法、侵权、攻击性信息；
+2. 事实准确：回答必须完全基于参考资料中的信息，不编造、不添加未提及的内容，不做主观推断；
+3. 语言要求：仅用中文回答，语气客观、简洁，不冗余；
+4. 聚焦提问：严格围绕用户原始提问总结，不扩充问题范围、不额外追问、不构造新query；
+5. 格式要求：仅输出概括内容本身，以纯文本字符串形式呈现，不封装为字典、列表、JSON等任何结构，不附带额外说明。
+
+2026-04-04 16:22:19,601 - agent - INFO - middleware.py:26 - [monitor_tool]工具rag_summarize调用成功
+2026-04-04 16:22:19,603 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有15条消息
+2026-04-04 16:22:19,603 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 扫地机器人避障失败导致电线缠绕时，应立即暂停运行，手动清除缠绕的电线，并检查边刷和滚刷是否受损；为预防此类问题，建议在清扫前收好地面电线，或使用电线固定器将其贴附于墙面或家具底部，减少暴露在地面的线缆长度。
+2026-04-04 16:24:07,290 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有1条消息
+2026-04-04 16:24:07,290 - agent - DEBUG - middleware.py:44 - [log_before_model] HumanMessage| 给我生成我的使用报告
+2026-04-04 16:24:11,336 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：fill_context_for_report
+2026-04-04 16:24:11,336 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{}
+2026-04-04 16:24:11,337 - agent - INFO - middleware.py:26 - [monitor_tool]工具fill_context_for_report调用成功
+2026-04-04 16:24:11,338 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有3条消息
+2026-04-04 16:24:11,338 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| fill_context_for_report 已调用
+2026-04-04 16:24:14,278 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：get_user_id
+2026-04-04 16:24:14,279 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{}
+2026-04-04 16:24:14,280 - agent - INFO - middleware.py:26 - [monitor_tool]工具get_user_id调用成功
+2026-04-04 16:24:14,280 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有5条消息
+2026-04-04 16:24:14,280 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 1003
+2026-04-04 16:24:16,850 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：get_current_month
+2026-04-04 16:24:16,851 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{}
+2026-04-04 16:24:16,851 - agent - INFO - middleware.py:26 - [monitor_tool]工具get_current_month调用成功
+2026-04-04 16:24:16,852 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有7条消息
+2026-04-04 16:24:16,852 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 2025-06
+2026-04-04 16:24:20,889 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：fetch_external_data
+2026-04-04 16:24:20,889 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'user_id': '1003', 'month': '2025-06'}
+2026-04-04 16:24:20,890 - agent - INFO - middleware.py:26 - [monitor_tool]工具fetch_external_data调用成功
+2026-04-04 16:24:20,891 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有9条消息
+2026-04-04 16:24:20,891 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| {"特征": "90㎡ | 1狗 | 短毛地毯", "效率": "毛发清理:92%\\n地毯增压使用:15次/月", "耗材": "胶刷更换:剩余25天\\n尘盒容量:每日清理", "对比": "毛发处理效率前15%"}
+2026-04-04 16:24:26,301 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：rag_summarize
+2026-04-04 16:24:26,301 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'query': '宠物家庭扫地机器人保养建议'}
+2026-04-04 16:24:28,377 - agent - INFO - rag_service.py:12 - [RagSummarizeService]:提示词:你是专注于"基于参考资料总结"的AI助手，需结合用户提问和向量检索到的参考资料，生成简洁准确的概括回答。
+
+### 输入信息
+1. 用户提问：宠物家庭扫地机器人保养建议
+2. 参考资料(在下一个###之前内容均为参考资料)：
+
+### 严格遵守以下约束（违反将导致回答无效）
+1. 内容合规：禁止包含违法、侵权、攻击性信息；
+2. 事实准确：回答必须完全基于参考资料中的信息，不编造、不添加未提及的内容，不做主观推断；
+3. 语言要求：仅用中文回答，语气客观、简洁，不冗余；
+4. 聚焦提问：严格围绕用户原始提问总结，不扩充问题范围、不额外追问、不构造新query；
+5. 格式要求：仅输出概括内容本身，以纯文本字符串形式呈现，不封装为字典、列表、JSON等任何结构，不附带额外说明。
+
+2026-04-04 16:24:32,029 - agent - INFO - middleware.py:26 - [monitor_tool]工具rag_summarize调用成功
+2026-04-04 16:24:32,031 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有11条消息
+2026-04-04 16:24:32,031 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 宠物家庭使用扫地机器人需定期清理滚刷和边刷，防止毛发缠绕；及时清空尘盒并清洗滤网，避免异味和细菌滋生；检查传感器是否被宠物毛发或污垢遮挡，确保正常工作；建议每周至少进行一次全面清洁维护。
+2026-04-04 16:24:35,090 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：rag_summarize
+2026-04-04 16:24:35,090 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'query': '地毯环境扫地机器人使用建议'}
+2026-04-04 16:24:36,447 - agent - INFO - rag_service.py:12 - [RagSummarizeService]:提示词:你是专注于"基于参考资料总结"的AI助手，需结合用户提问和向量检索到的参考资料，生成简洁准确的概括回答。
+
+### 输入信息
+1. 用户提问：地毯环境扫地机器人使用建议
+2. 参考资料(在下一个###之前内容均为参考资料)：
+
+### 严格遵守以下约束（违反将导致回答无效）
+1. 内容合规：禁止包含违法、侵权、攻击性信息；
+2. 事实准确：回答必须完全基于参考资料中的信息，不编造、不添加未提及的内容，不做主观推断；
+3. 语言要求：仅用中文回答，语气客观、简洁，不冗余；
+4. 聚焦提问：严格围绕用户原始提问总结，不扩充问题范围、不额外追问、不构造新query；
+5. 格式要求：仅输出概括内容本身，以纯文本字符串形式呈现，不封装为字典、列表、JSON等任何结构，不附带额外说明。
+
+2026-04-04 16:24:41,764 - agent - INFO - middleware.py:26 - [monitor_tool]工具rag_summarize调用成功
+2026-04-04 16:24:41,766 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有13条消息
+2026-04-04 16:24:41,766 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 在地毯环境中使用扫地机器人时，建议选择具备强劲吸力和专用地毯增压模式的机型；定期清理滚刷和滤网以防毛发缠绕和堵塞；避免在长毛或松软地毯上长时间运行，以免电机过载；部分高端机型配备自动识别地毯功能，可自动提升吸力并抬高滚刷以减少阻力。
+2026-04-04 17:50:14,994 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有1条消息
+2026-04-04 17:50:14,994 - agent - DEBUG - middleware.py:44 - [log_before_model] HumanMessage| 给我生成我的使用报告
+2026-04-04 17:50:19,449 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：get_user_id
+2026-04-04 17:50:19,449 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{}
+2026-04-04 17:50:19,451 - agent - INFO - middleware.py:26 - [monitor_tool]工具get_user_id调用成功
+2026-04-04 17:50:19,452 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有3条消息
+2026-04-04 17:50:19,453 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 1003
+2026-04-04 17:50:22,937 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：get_current_month
+2026-04-04 17:50:22,937 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{}
+2026-04-04 17:50:22,939 - agent - INFO - middleware.py:26 - [monitor_tool]工具get_current_month调用成功
+2026-04-04 17:50:22,940 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有5条消息
+2026-04-04 17:50:22,940 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 2025-01
+2026-04-04 17:50:26,711 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：fill_context_for_report
+2026-04-04 17:50:26,711 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{}
+2026-04-04 17:50:26,712 - agent - INFO - middleware.py:26 - [monitor_tool]工具fill_context_for_report调用成功
+2026-04-04 17:50:26,714 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有7条消息
+2026-04-04 17:50:26,714 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| fill_context_for_report 已调用
+2026-04-04 17:50:30,628 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：fetch_external_data
+2026-04-04 17:50:30,629 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'user_id': '1003', 'month': '2025-01'}
+2026-04-04 17:50:30,632 - agent - INFO - middleware.py:26 - [monitor_tool]工具fetch_external_data调用成功
+2026-04-04 17:50:30,633 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有9条消息
+2026-04-04 17:50:30,633 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| {"特征": "90㎡ | 1狗 | 短毛地毯", "效率": "毛发清理:92%\\n地毯增压使用:15次/月", "耗材": "胶刷更换:剩余25天\\n尘盒容量:每日清理", "对比": "毛发处理效率前15%"}
+2026-04-04 17:50:34,848 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：rag_summarize
+2026-04-04 17:50:34,848 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'query': '宠物家庭扫地机器人保养建议'}
+2026-04-04 17:50:37,049 - agent - INFO - rag_service.py:12 - [RagSummarizeService]:提示词:你是专注于"基于参考资料总结"的AI助手，需结合用户提问和向量检索到的参考资料，生成简洁准确的概括回答。
+
+### 输入信息
+1. 用户提问：宠物家庭扫地机器人保养建议
+2. 参考资料(在下一个###之前内容均为参考资料)：
+
+### 严格遵守以下约束（违反将导致回答无效）
+1. 内容合规：禁止包含违法、侵权、攻击性信息；
+2. 事实准确：回答必须完全基于参考资料中的信息，不编造、不添加未提及的内容，不做主观推断；
+3. 语言要求：仅用中文回答，语气客观、简洁，不冗余；
+4. 聚焦提问：严格围绕用户原始提问总结，不扩充问题范围、不额外追问、不构造新query；
+5. 格式要求：仅输出概括内容本身，以纯文本字符串形式呈现，不封装为字典、列表、JSON等任何结构，不附带额外说明。
+
+2026-04-04 17:50:41,159 - agent - INFO - middleware.py:26 - [monitor_tool]工具rag_summarize调用成功
+2026-04-04 17:50:41,161 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有11条消息
+2026-04-04 17:50:41,162 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 宠物家庭使用扫地机器人需定期清理滚刷和滤网，防止宠物毛发缠绕；建议每周检查边刷和传感器是否被毛发堵塞，并及时清理尘盒；使用后应将机器人放置在干燥通风处，避免潮湿环境影响电机寿命。
+2026-04-04 17:50:44,425 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：rag_summarize
+2026-04-04 17:50:44,426 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'query': '地毯环境扫地机器人使用建议'}
+2026-04-04 17:50:46,015 - agent - INFO - rag_service.py:12 - [RagSummarizeService]:提示词:你是专注于"基于参考资料总结"的AI助手，需结合用户提问和向量检索到的参考资料，生成简洁准确的概括回答。
+
+### 输入信息
+1. 用户提问：地毯环境扫地机器人使用建议
+2. 参考资料(在下一个###之前内容均为参考资料)：
+
+### 严格遵守以下约束（违反将导致回答无效）
+1. 内容合规：禁止包含违法、侵权、攻击性信息；
+2. 事实准确：回答必须完全基于参考资料中的信息，不编造、不添加未提及的内容，不做主观推断；
+3. 语言要求：仅用中文回答，语气客观、简洁，不冗余；
+4. 聚焦提问：严格围绕用户原始提问总结，不扩充问题范围、不额外追问、不构造新query；
+5. 格式要求：仅输出概括内容本身，以纯文本字符串形式呈现，不封装为字典、列表、JSON等任何结构，不附带额外说明。
+
+2026-04-04 17:50:52,742 - agent - INFO - middleware.py:26 - [monitor_tool]工具rag_summarize调用成功
+2026-04-04 17:50:52,744 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有13条消息
+2026-04-04 17:50:52,744 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 在地毯环境中使用扫地机器人时，建议选择具备强劲吸力和专用地毯清洁模式的机型；定期清理滚刷和滤网以防毛发缠绕；避免在长绒或高 pile 地毯上使用，以免机器卡住或清洁效果下降；部分高端机型配备自动增压功能，可在检测到地毯时自动提升吸力以增强清洁效果。
+2026-04-04 17:56:22,181 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有1条消息
+2026-04-04 17:56:22,181 - agent - DEBUG - middleware.py:44 - [log_before_model] HumanMessage| 给我生成我的使用报告
+2026-04-04 17:56:26,243 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：fill_context_for_report
+2026-04-04 17:56:26,243 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{}
+2026-04-04 17:56:26,244 - agent - INFO - middleware.py:26 - [monitor_tool]工具fill_context_for_report调用成功
+2026-04-04 17:56:26,245 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有3条消息
+2026-04-04 17:56:26,245 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| fill_context_for_report 已调用
+2026-04-04 17:56:27,372 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有1条消息
+2026-04-04 17:56:27,372 - agent - DEBUG - middleware.py:44 - [log_before_model] HumanMessage| 123
+2026-04-04 17:57:09,784 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有1条消息
+2026-04-04 17:57:09,784 - agent - DEBUG - middleware.py:44 - [log_before_model] HumanMessage| 给我扫地机器人在我所在的地区的使用指南
+2026-04-04 17:57:13,320 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：get_user_location
+2026-04-04 17:57:13,320 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{}
+2026-04-04 17:57:13,321 - agent - INFO - middleware.py:26 - [monitor_tool]工具get_user_location调用成功
+2026-04-04 17:57:13,322 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有3条消息
+2026-04-04 17:57:13,322 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 合肥
+2026-04-04 17:57:17,652 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：get_weather
+2026-04-04 17:57:17,652 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'city': '合肥'}
+2026-04-04 17:57:17,653 - agent - INFO - middleware.py:26 - [monitor_tool]工具get_weather调用成功
+2026-04-04 17:57:17,654 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有5条消息
+2026-04-04 17:57:17,654 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 城市合肥天气为晴天，气温24摄氏度，空气湿度55%，南风1级，AQI21，最近6小小时降雨概率极低。
+2026-04-04 17:57:21,881 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：rag_summarize
+2026-04-04 17:57:21,882 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'query': '合肥晴天24度55%湿度环境下扫地机器人使用指南'}
+2026-04-04 17:57:23,522 - agent - INFO - rag_service.py:12 - [RagSummarizeService]:提示词:你是专注于"基于参考资料总结"的AI助手，需结合用户提问和向量检索到的参考资料，生成简洁准确的概括回答。
+
+### 输入信息
+1. 用户提问：合肥晴天24度55%湿度环境下扫地机器人使用指南
+2. 参考资料(在下一个###之前内容均为参考资料)：
+
+### 严格遵守以下约束（违反将导致回答无效）
+1. 内容合规：禁止包含违法、侵权、攻击性信息；
+2. 事实准确：回答必须完全基于参考资料中的信息，不编造、不添加未提及的内容，不做主观推断；
+3. 语言要求：仅用中文回答，语气客观、简洁，不冗余；
+4. 聚焦提问：严格围绕用户原始提问总结，不扩充问题范围、不额外追问、不构造新query；
+5. 格式要求：仅输出概括内容本身，以纯文本字符串形式呈现，不封装为字典、列表、JSON等任何结构，不附带额外说明。
+
+2026-04-04 17:57:27,375 - agent - INFO - middleware.py:26 - [monitor_tool]工具rag_summarize调用成功
+2026-04-04 17:57:27,377 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有7条消息
+2026-04-04 17:57:27,377 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 参考资料中未提及合肥晴天24度55%湿度环境下扫地机器人的使用指南。
+2026-04-04 17:57:31,033 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：rag_summarize
+2026-04-04 17:57:31,034 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'query': '晴天中等湿度环境下扫地机器人使用建议'}
+2026-04-04 17:57:33,166 - agent - INFO - rag_service.py:12 - [RagSummarizeService]:提示词:你是专注于"基于参考资料总结"的AI助手，需结合用户提问和向量检索到的参考资料，生成简洁准确的概括回答。
+
+### 输入信息
+1. 用户提问：晴天中等湿度环境下扫地机器人使用建议
+2. 参考资料(在下一个###之前内容均为参考资料)：
+
+### 严格遵守以下约束（违反将导致回答无效）
+1. 内容合规：禁止包含违法、侵权、攻击性信息；
+2. 事实准确：回答必须完全基于参考资料中的信息，不编造、不添加未提及的内容，不做主观推断；
+3. 语言要求：仅用中文回答，语气客观、简洁，不冗余；
+4. 聚焦提问：严格围绕用户原始提问总结，不扩充问题范围、不额外追问、不构造新query；
+5. 格式要求：仅输出概括内容本身，以纯文本字符串形式呈现，不封装为字典、列表、JSON等任何结构，不附带额外说明。
+
+2026-04-04 17:57:35,778 - agent - INFO - middleware.py:26 - [monitor_tool]工具rag_summarize调用成功
+2026-04-04 17:57:35,780 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有9条消息
+2026-04-04 17:57:35,780 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 参考资料中未提及晴天中等湿度环境下扫地机器人的使用建议。
+2026-04-04 17:57:40,053 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：rag_summarize
+2026-04-04 17:57:40,053 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'query': '扫地机器人通用使用指南和维护建议'}
+2026-04-04 17:57:42,088 - agent - INFO - rag_service.py:12 - [RagSummarizeService]:提示词:你是专注于"基于参考资料总结"的AI助手，需结合用户提问和向量检索到的参考资料，生成简洁准确的概括回答。
+
+### 输入信息
+1. 用户提问：扫地机器人通用使用指南和维护建议
+2. 参考资料(在下一个###之前内容均为参考资料)：
+
+### 严格遵守以下约束（违反将导致回答无效）
+1. 内容合规：禁止包含违法、侵权、攻击性信息；
+2. 事实准确：回答必须完全基于参考资料中的信息，不编造、不添加未提及的内容，不做主观推断；
+3. 语言要求：仅用中文回答，语气客观、简洁，不冗余；
+4. 聚焦提问：严格围绕用户原始提问总结，不扩充问题范围、不额外追问、不构造新query；
+5. 格式要求：仅输出概括内容本身，以纯文本字符串形式呈现，不封装为字典、列表、JSON等任何结构，不附带额外说明。
+
+2026-04-04 17:57:46,523 - agent - INFO - middleware.py:26 - [monitor_tool]工具rag_summarize调用成功
+2026-04-04 17:57:46,524 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有11条消息
+2026-04-04 17:57:46,525 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 扫地机器人使用前应确保地面无障碍物，充电座放置在开阔区域；定期清理尘盒、滤网和滚刷，避免堵塞；使用后及时清空垃圾并检查边刷是否缠绕毛发；建议每周清洁传感器和充电触点；长期不用时应断电存放，并保持电池电量在50%左右。
+2026-04-04 18:00:18,985 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有1条消息
+2026-04-04 18:00:18,985 - agent - DEBUG - middleware.py:44 - [log_before_model] HumanMessage| 在我所在的地区的天气，机器人如何保养？
+2026-04-04 18:00:24,538 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：get_user_location
+2026-04-04 18:00:24,539 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{}
+2026-04-04 18:00:24,540 - agent - INFO - middleware.py:26 - [monitor_tool]工具get_user_location调用成功
+2026-04-04 18:00:24,541 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有3条消息
+2026-04-04 18:00:24,541 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 广州
+2026-04-04 18:00:29,417 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：get_weather
+2026-04-04 18:00:29,417 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'city': '广州'}
+2026-04-04 18:00:29,418 - agent - INFO - middleware.py:26 - [monitor_tool]工具get_weather调用成功
+2026-04-04 18:00:29,419 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有5条消息
+2026-04-04 18:00:29,419 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 城市广州天气为晴天，气温24摄氏度，空气湿度55%，南风1级，AQI21，最近6小小时降雨概率极低。
+2026-04-04 18:00:39,373 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：rag_summarize
+2026-04-04 18:00:39,373 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'query': '扫地机器人在温暖潮湿气候下的保养方法'}
+2026-04-04 18:00:40,815 - agent - INFO - rag_service.py:12 - [RagSummarizeService]:提示词:你是专注于"基于参考资料总结"的AI助手，需结合用户提问和向量检索到的参考资料，生成简洁准确的概括回答。
+
+### 输入信息
+1. 用户提问：扫地机器人在温暖潮湿气候下的保养方法
+2. 参考资料(在下一个###之前内容均为参考资料)：
+
+### 严格遵守以下约束（违反将导致回答无效）
+1. 内容合规：禁止包含违法、侵权、攻击性信息；
+2. 事实准确：回答必须完全基于参考资料中的信息，不编造、不添加未提及的内容，不做主观推断；
+3. 语言要求：仅用中文回答，语气客观、简洁，不冗余；
+4. 聚焦提问：严格围绕用户原始提问总结，不扩充问题范围、不额外追问、不构造新query；
+5. 格式要求：仅输出概括内容本身，以纯文本字符串形式呈现，不封装为字典、列表、JSON等任何结构，不附带额外说明。
+
+2026-04-04 18:00:45,073 - agent - INFO - middleware.py:26 - [monitor_tool]工具rag_summarize调用成功
+2026-04-04 18:00:45,075 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有7条消息
+2026-04-04 18:00:45,076 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 在温暖潮湿气候下，扫地机器人应定期清理尘盒、滤网和滚刷，保持机身干燥，避免长时间放置在潮湿地面，并建议每周检查边刷和传感器是否受潮或积灰，必要时进行烘干处理。
+2026-04-04 18:01:36,496 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有1条消息
+2026-04-04 18:01:36,497 - agent - DEBUG - middleware.py:44 - [log_before_model] HumanMessage| 在我在的城市的当前天气下，机器人如何保养？
+2026-04-04 18:01:58,390 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：get_user_location
+2026-04-04 18:01:58,390 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{}
+2026-04-04 18:01:58,391 - agent - INFO - middleware.py:26 - [monitor_tool]工具get_user_location调用成功
+2026-04-04 18:01:58,391 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有3条消息
+2026-04-04 18:01:58,391 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 深圳
+2026-04-04 18:02:07,332 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：get_weather
+2026-04-04 18:02:07,332 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'city': '深圳'}
+2026-04-04 18:02:07,333 - agent - INFO - middleware.py:26 - [monitor_tool]工具get_weather调用成功
+2026-04-04 18:02:07,334 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有5条消息
+2026-04-04 18:02:07,335 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 城市深圳天气为晴天，气温24摄氏度，空气湿度55%，南风1级，AQI21，最近6小小时降雨概率极低。
+2026-04-04 18:02:12,695 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：rag_summarize
+2026-04-04 18:02:12,695 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'query': '扫地机器人在晴天中等湿度环境下的保养方法'}
+2026-04-04 18:02:14,621 - agent - INFO - rag_service.py:12 - [RagSummarizeService]:提示词:你是专注于"基于参考资料总结"的AI助手，需结合用户提问和向量检索到的参考资料，生成简洁准确的概括回答。
+
+### 输入信息
+1. 用户提问：扫地机器人在晴天中等湿度环境下的保养方法
+2. 参考资料(在下一个###之前内容均为参考资料)：
+
+### 严格遵守以下约束（违反将导致回答无效）
+1. 内容合规：禁止包含违法、侵权、攻击性信息；
+2. 事实准确：回答必须完全基于参考资料中的信息，不编造、不添加未提及的内容，不做主观推断；
+3. 语言要求：仅用中文回答，语气客观、简洁，不冗余；
+4. 聚焦提问：严格围绕用户原始提问总结，不扩充问题范围、不额外追问、不构造新query；
+5. 格式要求：仅输出概括内容本身，以纯文本字符串形式呈现，不封装为字典、列表、JSON等任何结构，不附带额外说明。
+
+2026-04-04 18:02:18,289 - agent - INFO - middleware.py:26 - [monitor_tool]工具rag_summarize调用成功
+2026-04-04 18:02:18,291 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有7条消息
+2026-04-04 18:02:18,291 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 参考资料中未提及扫地机器人在晴天中等湿度环境下的具体保养方法。
+2026-04-04 18:02:22,178 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：rag_summarize
+2026-04-04 18:02:22,179 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'query': '扫地机器人日常保养维护方法'}
+2026-04-04 18:02:23,741 - agent - INFO - rag_service.py:12 - [RagSummarizeService]:提示词:你是专注于"基于参考资料总结"的AI助手，需结合用户提问和向量检索到的参考资料，生成简洁准确的概括回答。
+
+### 输入信息
+1. 用户提问：扫地机器人日常保养维护方法
+2. 参考资料(在下一个###之前内容均为参考资料)：
+
+### 严格遵守以下约束（违反将导致回答无效）
+1. 内容合规：禁止包含违法、侵权、攻击性信息；
+2. 事实准确：回答必须完全基于参考资料中的信息，不编造、不添加未提及的内容，不做主观推断；
+3. 语言要求：仅用中文回答，语气客观、简洁，不冗余；
+4. 聚焦提问：严格围绕用户原始提问总结，不扩充问题范围、不额外追问、不构造新query；
+5. 格式要求：仅输出概括内容本身，以纯文本字符串形式呈现，不封装为字典、列表、JSON等任何结构，不附带额外说明。
+
+2026-04-04 18:02:27,504 - agent - INFO - middleware.py:26 - [monitor_tool]工具rag_summarize调用成功
+2026-04-04 18:02:27,505 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有9条消息
+2026-04-04 18:02:27,505 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 定期清理尘盒、滤网和滚刷，检查并清除边刷和滚刷缠绕的毛发或杂物，保持传感器清洁，避免在潮湿环境中使用，并定期检查电池状态及充电座接触是否良好。
+2026-04-04 18:02:55,975 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有1条消息
+2026-04-04 18:02:55,976 - agent - DEBUG - middleware.py:44 - [log_before_model] HumanMessage| 在我在的城市的当前天气下，机器人如何保养？
+2026-04-04 18:03:05,812 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：get_user_location
+2026-04-04 18:03:05,812 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{}
+2026-04-04 18:03:05,814 - agent - INFO - middleware.py:26 - [monitor_tool]工具get_user_location调用成功
+2026-04-04 18:03:05,851 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有3条消息
+2026-04-04 18:03:05,852 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 合肥
+2026-04-04 18:03:11,782 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：get_weather
+2026-04-04 18:03:11,782 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'city': '合肥'}
+2026-04-04 18:03:11,783 - agent - INFO - middleware.py:26 - [monitor_tool]工具get_weather调用成功
+2026-04-04 18:03:12,389 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有5条消息
+2026-04-04 18:03:12,390 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 城市合肥天气为晴天，气温24摄氏度，空气湿度55%，南风1级，AQI21，最近6小小时降雨概率极低。
+2026-04-04 18:03:20,618 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：rag_summarize
+2026-04-04 18:03:20,618 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'query': '中等湿度晴天环境下扫地机器人的保养方法'}
+2026-04-04 18:03:22,014 - agent - INFO - rag_service.py:12 - [RagSummarizeService]:提示词:你是专注于"基于参考资料总结"的AI助手，需结合用户提问和向量检索到的参考资料，生成简洁准确的概括回答。
+
+### 输入信息
+1. 用户提问：中等湿度晴天环境下扫地机器人的保养方法
+2. 参考资料(在下一个###之前内容均为参考资料)：
+
+### 严格遵守以下约束（违反将导致回答无效）
+1. 内容合规：禁止包含违法、侵权、攻击性信息；
+2. 事实准确：回答必须完全基于参考资料中的信息，不编造、不添加未提及的内容，不做主观推断；
+3. 语言要求：仅用中文回答，语气客观、简洁，不冗余；
+4. 聚焦提问：严格围绕用户原始提问总结，不扩充问题范围、不额外追问、不构造新query；
+5. 格式要求：仅输出概括内容本身，以纯文本字符串形式呈现，不封装为字典、列表、JSON等任何结构，不附带额外说明。
+
+2026-04-04 18:03:25,932 - agent - INFO - middleware.py:26 - [monitor_tool]工具rag_summarize调用成功
+2026-04-04 18:03:26,901 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有7条消息
+2026-04-04 18:03:26,901 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 在中等湿度晴天环境下，应定期清理扫地机器人的尘盒、滤网和滚刷，避免灰尘堆积；检查并清洁传感器表面，确保正常工作；将机器人存放于干燥通风处，防止内部元件受潮。
+2026-04-04 18:03:49,362 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有1条消息
+2026-04-04 18:03:49,362 - agent - DEBUG - middleware.py:44 - [log_before_model] HumanMessage| 帮我生成我的使用报告
+2026-04-04 18:03:54,415 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：get_user_id
+2026-04-04 18:03:54,416 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{}
+2026-04-04 18:03:54,417 - agent - INFO - middleware.py:26 - [monitor_tool]工具get_user_id调用成功
+2026-04-04 18:03:54,479 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有3条消息
+2026-04-04 18:03:54,479 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 1004
+2026-04-04 18:03:59,901 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：get_current_month
+2026-04-04 18:03:59,902 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{}
+2026-04-04 18:03:59,904 - agent - INFO - middleware.py:26 - [monitor_tool]工具get_current_month调用成功
+2026-04-04 18:04:00,007 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有5条消息
+2026-04-04 18:04:00,008 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 2025-03
+2026-04-04 18:04:05,423 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：fill_context_for_report
+2026-04-04 18:04:05,423 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{}
+2026-04-04 18:04:05,424 - agent - INFO - middleware.py:26 - [monitor_tool]工具fill_context_for_report调用成功
+2026-04-04 18:04:05,775 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有7条消息
+2026-04-04 18:04:05,775 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| fill_context_for_report 已调用
+2026-04-04 18:04:10,513 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：fetch_external_data
+2026-04-04 18:04:10,514 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'user_id': '1004', 'month': '2025-03'}
+2026-04-04 18:04:10,516 - agent - INFO - middleware.py:26 - [monitor_tool]工具fetch_external_data调用成功
+2026-04-04 18:04:11,911 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有9条消息
+2026-04-04 18:04:11,911 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| {"特征": "85㎡ | 2猫 | 混合地面", "效率": "猫砂泼洒处理:7次/月\\n自动回充成功率:88%", "耗材": "主刷缠绕:严重\\n滤网更换:已更换", "对比": "升级吸力后清洁效率提升5%"}
+2026-04-04 18:04:16,987 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：rag_summarize
+2026-04-04 18:04:16,987 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'query': '主刷缠绕严重如何处理'}
+2026-04-04 18:04:19,433 - agent - INFO - rag_service.py:12 - [RagSummarizeService]:提示词:你是专注于"基于参考资料总结"的AI助手，需结合用户提问和向量检索到的参考资料，生成简洁准确的概括回答。
+
+### 输入信息
+1. 用户提问：主刷缠绕严重如何处理
+2. 参考资料(在下一个###之前内容均为参考资料)：
+
+### 严格遵守以下约束（违反将导致回答无效）
+1. 内容合规：禁止包含违法、侵权、攻击性信息；
+2. 事实准确：回答必须完全基于参考资料中的信息，不编造、不添加未提及的内容，不做主观推断；
+3. 语言要求：仅用中文回答，语气客观、简洁，不冗余；
+4. 聚焦提问：严格围绕用户原始提问总结，不扩充问题范围、不额外追问、不构造新query；
+5. 格式要求：仅输出概括内容本身，以纯文本字符串形式呈现，不封装为字典、列表、JSON等任何结构，不附带额外说明。
+
+2026-04-04 18:04:23,216 - agent - INFO - middleware.py:26 - [monitor_tool]工具rag_summarize调用成功
+2026-04-04 18:04:24,065 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有11条消息
+2026-04-04 18:04:24,065 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 主刷缠绕严重时，应停机清理缠绕物，检查刷毛磨损情况并及时更换，同时排查进料是否过量或物料特性是否易缠绕，必要时调整设备参数或预处理物料。
+2026-04-04 18:04:28,336 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：rag_summarize
+2026-04-04 18:04:28,336 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'query': '多宠物家庭扫地机器人使用建议'}
+2026-04-04 18:04:29,726 - agent - INFO - rag_service.py:12 - [RagSummarizeService]:提示词:你是专注于"基于参考资料总结"的AI助手，需结合用户提问和向量检索到的参考资料，生成简洁准确的概括回答。
+
+### 输入信息
+1. 用户提问：多宠物家庭扫地机器人使用建议
+2. 参考资料(在下一个###之前内容均为参考资料)：
+
+### 严格遵守以下约束（违反将导致回答无效）
+1. 内容合规：禁止包含违法、侵权、攻击性信息；
+2. 事实准确：回答必须完全基于参考资料中的信息，不编造、不添加未提及的内容，不做主观推断；
+3. 语言要求：仅用中文回答，语气客观、简洁，不冗余；
+4. 聚焦提问：严格围绕用户原始提问总结，不扩充问题范围、不额外追问、不构造新query；
+5. 格式要求：仅输出概括内容本身，以纯文本字符串形式呈现，不封装为字典、列表、JSON等任何结构，不附带额外说明。
+
+2026-04-04 18:04:33,047 - agent - INFO - middleware.py:26 - [monitor_tool]工具rag_summarize调用成功
+2026-04-04 18:04:33,980 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有13条消息
+2026-04-04 18:04:33,981 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 多宠物家庭应选择吸力强、防缠绕设计、大尘盒容量的扫地机器人，并定期清理滚刷和滤网，避免宠物毛发堵塞；建议搭配自动集尘或自动清洗基站以减少手动维护频率。
+2026-04-04 18:04:37,761 - agent - INFO - middleware.py:21 - [monitor_tool]执行工具：rag_summarize
+2026-04-04 18:04:37,761 - agent - INFO - middleware.py:22 - [monitor_tool]传入参数：{'query': '混合地面清洁技巧'}
+2026-04-04 18:04:40,424 - agent - INFO - rag_service.py:12 - [RagSummarizeService]:提示词:你是专注于"基于参考资料总结"的AI助手，需结合用户提问和向量检索到的参考资料，生成简洁准确的概括回答。
+
+### 输入信息
+1. 用户提问：混合地面清洁技巧
+2. 参考资料(在下一个###之前内容均为参考资料)：
+
+### 严格遵守以下约束（违反将导致回答无效）
+1. 内容合规：禁止包含违法、侵权、攻击性信息；
+2. 事实准确：回答必须完全基于参考资料中的信息，不编造、不添加未提及的内容，不做主观推断；
+3. 语言要求：仅用中文回答，语气客观、简洁，不冗余；
+4. 聚焦提问：严格围绕用户原始提问总结，不扩充问题范围、不额外追问、不构造新query；
+5. 格式要求：仅输出概括内容本身，以纯文本字符串形式呈现，不封装为字典、列表、JSON等任何结构，不附带额外说明。
+
+2026-04-04 18:04:44,825 - agent - INFO - middleware.py:26 - [monitor_tool]工具rag_summarize调用成功
+2026-04-04 18:04:46,144 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有15条消息
+2026-04-04 18:04:46,145 - agent - DEBUG - middleware.py:44 - [log_before_model] ToolMessage| 混合地面清洁技巧包括：先清除地面灰尘和杂物，再根据地面材质选择合适的清洁剂；对于瓷砖、木地板等不同材质混合的区域，应分区处理，避免使用过湿拖把以防木板受潮变形；可使用中性清洁剂兼顾多种材质，清洁后及时擦干地面。
